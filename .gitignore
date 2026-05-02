@@ -1,0 +1,7 @@
+.venv
+.vscode
+ARCHIVE/
+*.xlsx
+__pycache__/
+*.sqlite
+DATA_SOURCE/

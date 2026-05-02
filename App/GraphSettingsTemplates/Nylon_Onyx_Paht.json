@@ -1,0 +1,65 @@
+{
+    "chart_type": "bar",
+    "data_mapping": {
+        "x_column": "",
+        "y_column": "",
+        "color_by": "file_name",
+        "metric": "total_absorbed_energy_j",
+        "group_by": "primary_material",
+        "aggregation": "mean",
+        "error_bars": true,
+        "error_type": "std"
+    },
+    "appearance": {
+        "title": "",
+        "title_font_size": 20,
+        "x_label": "Primary Material",
+        "x_label_font_size": 20,
+        "y_label": "Total Absorbed Energy (J)",
+        "y_label_font_size": 20,
+        "tick_font_size": 16,
+        "legend_font_size": 12,
+        "show_grid_x": true,
+        "show_grid_y": true,
+        "show_legend": false
+    },
+    "axis_limits": {
+        "x_enabled": false,
+        "x_min": 0.0,
+        "x_max": 0.0,
+        "y_enabled": false,
+        "y_min": 0.0,
+        "y_max": 0.0
+    },
+    "colors": {
+        "palette": "Colorblind-Friendly",
+        "overrides": {
+            "Nylon White": "#0072B2",
+            "Onyx": "#D55E00",
+            "Paht": "#009E73"
+        },
+        "background": "#ffffff",
+        "plot_area": "#ffffff"
+    },
+    "line_style": {
+        "line_width": 2.0,
+        "dash": "solid",
+        "marker_size": 4,
+        "marker_symbol": "circle",
+        "show_markers": true,
+        "downsample": true,
+        "max_points": 1000
+    },
+    "bar_style": {
+        "bar_width": 0.5999999999999999,
+        "outline_width": 2,
+        "outline_color": "#000000",
+        "group_mode": "group"
+    },
+    "border_style": {
+        "axis_line_width": 2,
+        "axis_line_color": "#000000",
+        "show_border": true,
+        "border_width": 2
+    }
+}

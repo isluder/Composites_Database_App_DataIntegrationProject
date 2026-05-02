@@ -1,0 +1,14 @@
+{
+    "file_name": "",
+    "student": "Isaac Sluder",
+    "project_title": "Hygroscopicity",
+    "primary_material": "Onyx",
+    "secondary_material": "",
+    "layup": "",
+    "test_conducted": "Tensile",
+    "fixture": "",
+    "extraction_algorithm": "tensile_extraction.py",
+    "pivot_variable_1": "60C",
+    "pivot_variable_2": "50RH",
+    "pivot_variable_3": ""
+}
